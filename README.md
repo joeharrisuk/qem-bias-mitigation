@@ -30,4 +30,4 @@ Software to run applications on IBM quantum computers / classical simulators usi
 Joseph Harris, Kevin Lively
 
 ## References
-[ arXiv link ]
+Joseph Harris, Kevin Lively, and Peter K Schuhmacher. Reducing Quantum Error Mitigation Bias Using Verifiable Benchmark Circuits (2026). [arXiv:2603.10224](https://arxiv.org/abs/2603.10224).
