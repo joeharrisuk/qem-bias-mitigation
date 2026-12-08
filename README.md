@@ -1,4 +1,4 @@
-# QEM Bias Mitigation
+# Methods for the bias mitigation of quantum error mitigation methods
 
 Software to run applications on IBM quantum computers / classical simulators using error mitigation methods which are improved through the use of benchmarking circuits. 
 
